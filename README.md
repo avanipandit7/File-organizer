@@ -215,11 +215,12 @@ Uses **PDFKit** to create formatted PDF documents programmatically from stored t
 # 📈 Future Backend Enhancements
 
 - Recursive folder scanning.
-- Watch mode using `chokidar`.
+- Watch mode using 
 - Configurable file categories via JSON.
 - Logging with timestamps.
 - Generate organization summary reports.
 - Unit tests using Jest or Vitest.
+- Developer Experience & CLI Polish
 
 ---
 
